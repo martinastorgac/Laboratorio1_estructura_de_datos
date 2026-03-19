@@ -12,3 +12,9 @@ exercises.c:78:16: error: assignment to ‘void *’ from ‘int’ makes pointe
    78 |       elemento = current(L);
       |                ^
 fb4a125
+Thu Mar 19 07:38:28 PM UTC 2026: 
+ exercises.c | 7 +++----
+ 1 file changed, 3 insertions(+), 4 deletions(-)
+ tests:  1|4
+total_score: 20/70
+5926493
