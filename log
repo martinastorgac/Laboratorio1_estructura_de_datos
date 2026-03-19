@@ -1,0 +1,14 @@
+Thu Mar 19 07:30:32 PM UTC 2026: 
+ exercises.c | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘eliminaElementos’:
+exercises.c:78:18: error: implicit declaration of function ‘current’; did you mean ‘popCurrent’? [-Wimplicit-function-declaration]
+   78 |       elemento = current(L);
+      |                  ^~~~~~~
+      |                  popCurrent
+exercises.c:78:16: error: assignment to ‘void *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+   78 |       elemento = current(L);
+      |                ^
+fb4a125
