@@ -146,6 +146,7 @@ int parentesisBalanceados(char *cadena) {
          }
       }
 
+   if ((contadorP == 0) || (contadorP2 == 0)) return 0 ;
    if (contadorP == contadorP2) return 1 ;
    else return 0 ;
 }
