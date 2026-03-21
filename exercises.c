@@ -60,8 +60,14 @@ Crea una función que reciba una lista de enteros (int*) y
 retorne la suma de sus elementos.
 */
 int sumaLista(List *L) {
-   printf("hola mundo") ;
-   return 0;
+   int suma ;
+   int *elemento = first(L) ;
+   while (elemento != NULL)
+      {
+         suma += *elemento ;
+         elemento = next(L) ;
+      }
+   return suma ;
 }
 
 /*
