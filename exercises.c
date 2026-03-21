@@ -109,13 +109,13 @@ void copia_pila(Stack* P1, Stack* P2) {
    while (top(P1) != NULL)
       {
          void *dato = pop(P1) ;
-         push(dato, pila_aux) ;
+         push(pila_aux, dato) ;
       }
 
    while (top(pila_aux) != NULL)
       {
          void *dato = pop(pila_aux) ;
-         push(dato, P2) ;
+         push(P2, dato) ;
       }
 
    
