@@ -43,7 +43,7 @@ Al finalizar retorna la lista creada.
 
 List* crea_lista() {
    List* L = create_list();
-   int *contador = 1 ;
+   int contador = 1 ;
    while (contador <= 10)
       {
          int *puntero = malloc(sizeof(int)) ;
