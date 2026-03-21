@@ -150,3 +150,44 @@ Sat Mar 21 08:02:55 PM UTC 2026:
  tests:  3|2
 total_score: 40/70
 759abd3
+Sat Mar 21 08:16:48 PM UTC 2026: 
+ exercises.c | 17 +++++++++++++++++
+ 1 file changed, 17 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘copia_pila’:
+exercises.c:107:22: error: implicit declaration of function ‘CreateStack’; did you mean ‘create_stack’? [-Wimplicit-function-declaration]
+  107 |    Stack* pila_aux = CreateStack() ;
+      |                      ^~~~~~~~~~~
+      |                      create_stack
+exercises.c:107:22: error: initialization of ‘Stack *’ {aka ‘List *’} from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+exercises.c:111:15: error: variable or field ‘dato’ declared void
+  111 |          void dato = pop(P1) ;
+      |               ^~~~
+exercises.c:111:22: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  111 |          void dato = pop(P1) ;
+      |                      ^~~
+exercises.c:112:15: error: passing argument 1 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  112 |          push(dato, pila_aux) ;
+      |               ^~~~
+      |               |
+      |               int
+In file included from exercises.c:7:
+stack.h:11:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |           ~~~~~~~^~~~~
+exercises.c:117:15: error: variable or field ‘dato’ declared void
+  117 |          void dato = pop(pila_aux) ;
+      |               ^~~~
+exercises.c:117:22: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+  117 |          void dato = pop(pila_aux) ;
+      |                      ^~~
+exercises.c:118:15: error: passing argument 1 of ‘push’ makes pointer from integer without a cast [-Wint-conversion]
+  118 |          push(dato, P2) ;
+      |               ^~~~
+      |               |
+      |               int
+stack.h:11:18: note: expected ‘Stack *’ {aka ‘List *’} but argument is of type ‘int’
+   11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
+      |           ~~~~~~~^~~~~
+d8ddbaf
