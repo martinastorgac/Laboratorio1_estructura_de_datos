@@ -77,3 +77,23 @@ Sat Mar 21 07:43:00 PM UTC 2026:
  tests:  1|4
 total_score: 20/70
 730d666
+Sat Mar 21 07:43:55 PM UTC 2026: 
+ exercises.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:51:23: error: passing argument 2 of ‘pushFront’ makes pointer from integer without a cast [-Wint-conversion]
+   51 |          pushFront(L, *puntero) ;
+      |                       ^~~~~~~~
+      |                       |
+      |                       int
+In file included from exercises.c:6:
+arraylist.h:17:31: note: expected ‘void *’ but argument is of type ‘int’
+   17 | void pushFront(List *L, void *dato);
+      |                         ~~~~~~^~~~
+exercises.c:54:9: error: ‘puntero’ undeclared (first use in this function)
+   54 |    free(puntero) ;
+      |         ^~~~~~~
+exercises.c:54:9: note: each undeclared identifier is reported only once for each function it appears in
+0e21ba6
