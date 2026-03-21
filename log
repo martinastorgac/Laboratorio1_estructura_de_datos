@@ -126,3 +126,9 @@ exercises.c:54:9: error: ‘puntero’ undeclared (first use in this function)
       |         ^~~~~~~
 exercises.c:54:9: note: each undeclared identifier is reported only once for each function it appears in
 1abf8bb
+Sat Mar 21 07:46:06 PM UTC 2026: 
+ exercises.c | 1 -
+ 1 file changed, 1 deletion(-)
+ tests:  2|3
+total_score: 30/70
+6eba85f

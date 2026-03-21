@@ -51,7 +51,6 @@ List* crea_lista() {
          pushFront(L, puntero) ;
          contador++;
       }
-   free(puntero) ;
    return L;
 }
 
