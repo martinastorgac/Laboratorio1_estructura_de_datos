@@ -135,7 +135,10 @@ int parentesisBalanceados(char *cadena) {
       {
          if ((cadena[i] != '(') || (cadena[i] != ')'))
          {
-            return 0 ;
+            if (cadena[i] != ' ')
+            {
+               return 0 ;
+            }
          }
       }
    return 1 ;
