@@ -41,3 +41,17 @@ Sat Mar 21 04:21:13 PM UTC 2026:
  tests:  1|4
 total_score: 20/70
 d9db3cb
+Sat Mar 21 07:29:51 PM UTC 2026: 
+ exercises.c | 6 ++++++
+ 1 file changed, 6 insertions(+)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘crea_lista’:
+exercises.c:46:20: error: initialization of ‘int *’ from ‘int’ makes pointer from integer without a cast [-Wint-conversion]
+   46 |    int *contador = 1 ;
+      |                    ^
+exercises.c:47:20: error: comparison between pointer and integer [-Werror]
+   47 |    while (contador <= 10)
+      |                    ^~
+cc1: all warnings being treated as errors
+1c36649
