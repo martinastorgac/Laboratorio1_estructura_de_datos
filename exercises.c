@@ -131,9 +131,13 @@ paraéntesis balanceados. Retorna 1 si están balanceados,
 
 int parentesisBalanceados(char *cadena) {
 
-   size_t largo = strlen(cadena) ;
-
-   if (largo % 2 == 0) return 1 ;
-   else return 0 ;
+   for (i = 0 ; cadena[i] != '/0' ; i++)
+      {
+         if ((cadena[i] != '(') || (cadena[i] != ')'))
+         {
+            return 0 ;
+         }
+      }
+   return 1 ;
 }
 

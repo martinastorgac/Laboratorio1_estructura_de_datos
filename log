@@ -251,3 +251,18 @@ Sat Mar 21 08:29:39 PM UTC 2026:
  tests:  7|1
 total_score: 60/70
 e8204e3
+Sat Mar 21 08:32:09 PM UTC 2026: 
+ exercises.c | 12 ++++++++----
+ 1 file changed, 8 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:134:9: error: ‘i’ undeclared (first use in this function)
+  134 |    for (i = 0 ; cadena[i] != '/0' ; i++)
+      |         ^
+exercises.c:134:9: note: each undeclared identifier is reported only once for each function it appears in
+exercises.c:134:30: error: multi-character character constant [-Werror=multichar]
+  134 |    for (i = 0 ; cadena[i] != '/0' ; i++)
+      |                              ^~~~
+cc1: all warnings being treated as errors
+ecc4a05
