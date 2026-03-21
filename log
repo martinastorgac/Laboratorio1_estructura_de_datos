@@ -266,3 +266,14 @@ exercises.c:134:30: error: multi-character character constant [-Werror=multichar
       |                              ^~~~
 cc1: all warnings being treated as errors
 ecc4a05
+Sat Mar 21 08:32:45 PM UTC 2026: 
+ exercises.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:134:34: error: multi-character character constant [-Werror=multichar]
+  134 |    for (int i = 0 ; cadena[i] != '/0' ; i++)
+      |                                  ^~~~
+cc1: all warnings being treated as errors
+b1c06f1
