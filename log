@@ -317,3 +317,16 @@ stack.h:11:31: note: expected ‘void *’ but argument is of type ‘char’
    11 | void push(Stack *stack, void *data) { pushFront(stack, data); }
       |                         ~~~~~~^~~~
 e506cf7
+Sat Mar 21 09:48:36 PM UTC 2026: 
+ exercises.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+exercises.c: In function ‘parentesisBalanceados’:
+exercises.c:139:27: error: implicit declaration of function ‘siezof’ [-Wimplicit-function-declaration]
+  139 |          char *p = malloc(siezof(char)) ;
+      |                           ^~~~~~
+exercises.c:139:34: error: expected expression before ‘char’
+  139 |          char *p = malloc(siezof(char)) ;
+      |                                  ^~~~
+341bc96
