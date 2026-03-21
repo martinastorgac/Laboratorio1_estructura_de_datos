@@ -46,9 +46,9 @@ List* crea_lista() {
    int contador = 1 ;
    while (contador <= 10)
       {
-         int *puntero = malloc(sizeof(int)) ;
+         void *puntero = malloc(sizeof(int)) ;
          *puntero = contador ;
-         pushFront(L, *puntero) ;
+         pushFront(L, puntero) ;
          contador++;
       }
    free(puntero) ;
