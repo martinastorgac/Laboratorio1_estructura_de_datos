@@ -116,10 +116,9 @@ void copia_pila(Stack* P1, Stack* P2) {
       {
          void *dato = pop(pila_aux) ;
          push(P2, dato) ;
+         push (P1, dato) ;
       }
 
-   
-   
    
 }
 
