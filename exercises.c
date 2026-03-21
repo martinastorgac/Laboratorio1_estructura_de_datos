@@ -48,7 +48,7 @@ List* crea_lista() {
       {
          int *puntero = malloc(sizeof(int)) ;
          *puntero = contador ;
-         pushFront(L, puntero) ;
+         pushBack(L, puntero) ;
          contador++;
       }
    return L;
